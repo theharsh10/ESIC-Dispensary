@@ -1,0 +1,40 @@
+{
+  "name": "esic-pune-dashboard",
+  "version": "5.0.0",
+  "description": "Enhanced ESIC Pune Healthcare Dashboard - Interactive Command Center",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "build": "echo 'No build process required - static files'",
+    "deploy": "gh-pages -d .",
+    "test": "echo 'Tests not implemented yet'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/esic-pune-dashboard.git"
+  },
+  "keywords": [
+    "healthcare",
+    "dashboard", 
+    "esic",
+    "pune",
+    "medical",
+    "analytics",
+    "government"
+  ],
+  "author": "DigiFacility Team - DPH_CoE",
+  "license": "Government",
+  "bugs": {
+    "url": "https://github.com/yourusername/esic-pune-dashboard/issues"
+  },
+  "homepage": "https://yourusername.github.io/esic-pune-dashboard",
+  "devDependencies": {
+    "gh-pages": "^3.2.3",
+    "http-server": "^14.1.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
